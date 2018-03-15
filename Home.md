@@ -1,0 +1,62 @@
+![Senac logo](https://user-images.githubusercontent.com/22719369/29275550-e614a5be-80e1-11e7-8696-9ab7259a2255.jpg) 
+
+***
+
+ Disciplina: TCC.  
+ Professor: Ângelo Gonçalves da Luz.   
+ Orientador: Dr. Paulo Roberto Gomes Luzzardi.    
+
+***
+
+
+## HomeFarm - Gerenciamento de Animais do Campo.  
+
+## Motivação/Justificativa  
+
+Como motivação principal deste trabalho, pretende-se melhorar o aprendizado de novas tecnologias, adaptação ao novo e o desenvolvimento de um sistema altamente necessário para o dia a dia de proprietários de animais de grande porte e de fazendas. Visando que esses proprietários tem uma certa dificuldade de controle desses animais em grande quantidade, assim ter um controle maior, assim facilitando e organizando de forma mais eficiente do que o uso de papeis e ter um alto controle de gastos e de saúde dos animais. O Sistema permitirá o cadastro de animais, ter gráficos de rendimento, ter um controle em relação as vacinações e doenças desses animais.
+
+
+## Objetivo Geral  
+
+O trabalho tem por objetivo geral desenvolver um programa para gerenciar animais do campo. O sistema permite fazer cadastros de animais, controle de gastos e estoque, controle com vacinações, controle de doenças, gerar relatorios de rendimento. O sistema contará com uma área administrativa para o proprietário. Com a programação do sistema e com o decorrer do semestre, desta forma, melhorando nossas habilidades de desenvolvimento e aprendendo a utilizar novas tecnologias.  
+
+## Objetivos Específicos  
+
+A seguir serão apresentados os objetivos específicos necessários ao desenvolvimento
+da aplicação:  
+
+* Estudar as linguagens de programação utilizadas no projeto  
+* Elaborar levantamento de requisitos  
+* Elaborar diagrama ER  
+* Elaborar diagrama de casos de uso  
+* Estudar o Framework Laravel  
+* Layout do sistema  
+* Desenvolvimento de CRUDs  
+* Desenvolver o sistema  
+
+## Requisitos  
+A seguir serão apresentados os Requisitos Funcionais e os Requisitos Não-Funcionais  
+
+### Requisitos Funcionais  
+
+[RF 01] Gerenciar Animais (Criar, editar, excluir)                                                                                 
+[RF 02] Gerenciamento de prenhes (data que foi coberta, estimativa de nascimento)     
+[RF 03] Gerenciar Vacinas (Criar, editar, excluir)       
+[RF 04] Controle de Doenças  
+[RF 05] Controle de Baixas   
+[RF 06] Gerar relatórios de lucratividade                                                                           
+[RF 07] Gerar relatórios de produção                                                                                       
+[RF 08] Gerenciar estoque (Criar, editar, excluir)
+[RF 09] Realizar controle de estoque      
+[RF 10] Gerar relatórios de estoque 
+
+
+### Requisitos não Funcionais  
+
+[RNF 01] Sistema Web  
+[RNF 02] Apenas o Proprietário pode gerar e visualizar relatórios   
+[RNF 03] Apenas o proprietário pode fazer cadastro de animais   
+[RNF 04] Proprietário pode fazer controle de estoque   
+[RNF 05] Realizar backup diário  
+[RNF 06] Realizar log de todos os usuários  
+  
