@@ -46,7 +46,7 @@ A seguir serão apresentados os Requisitos Funcionais e os Requisitos Não-Funci
 [RF 05] Controle de Baixas   
 [RF 06] Gerar relatórios de lucratividade                                                                           
 [RF 07] Gerar relatórios de produção                                                                                       
-[RF 08] Gerenciar estoque (Criar, editar, excluir)
+[RF 08] Gerenciar estoque (Criar, editar, excluir)  
 [RF 09] Realizar controle de estoque      
 [RF 10] Gerar relatórios de estoque 
 
