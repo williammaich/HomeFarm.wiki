@@ -18,7 +18,7 @@ Como motivação principal deste trabalho, pretende-se melhorar o aprendizado de
 
 ## Objetivo Geral  
 
-O trabalho tem por objetivo geral desenvolver um programa para gerenciar animais do campo. O sistema permite fazer cadastros de animais, controle de gastos e estoque, controle com vacinações, controle de doenças, gerar relatorios de rendimento. O sistema contará com uma área administrativa para o proprietário. Com a programação do sistema e com o decorrer do semestre, desta forma, melhorando nossas habilidades de desenvolvimento e aprendendo a utilizar novas tecnologias.  
+O trabalho tem por objetivo geral desenvolver um programa para gerenciar animais do campo, assim incentivando ao homem do campo a utilização de novas ferramentas administrativas e tecnologias para facilitar a sua vida. O sistema permite fazer cadastros de animais, controle de gastos e estoque, controle com vacinações, controle de doenças, gerar relatorios de rendimento. O sistema contará com uma área administrativa para o proprietário. Com a programação do sistema e com o decorrer do semestre, desta forma, melhorando minhas habilidades de desenvolvimento e aprendendo a utilizar novas tecnologias.  
 
 ## Objetivos Específicos  
 
@@ -26,13 +26,14 @@ A seguir serão apresentados os objetivos específicos necessários ao desenvolv
 da aplicação:  
 
 * Estudar as linguagens de programação utilizadas no projeto  
+* Estudar o dia a dia do homem do campo 
 * Elaborar levantamento de requisitos  
 * Elaborar diagrama ER  
 * Elaborar diagrama de casos de uso  
-* Estudar o Framework Laravel  
 * Layout do sistema  
 * Desenvolvimento de CRUDs  
 * Desenvolver o sistema  
+
 
 ## Requisitos  
 A seguir serão apresentados os Requisitos Funcionais e os Requisitos Não-Funcionais  
