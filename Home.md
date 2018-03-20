@@ -68,7 +68,12 @@ A seguir serão apresentados os Requisitos Funcionais e os Requisitos Não-Funci
 |Estudar linguagens| X     |  #    |    #  |     #  | #     |  #    |  #    |  #     |   #   |    #   |
 |Estudar rotinas do homem do campo| X    |  #    |    #  |     #  |   #   |      |      |       |      |       |
 |Levantamento de requisitos| X     |  #    |      |       |      |      |      |       |      |       |
-|Elaborar ER| X     |  #    |    #  |      |     |    |      |       |      |       |
-|Elaborar diagrama de casos de uso| X     |  #    |    #  |    #   |   #   |      |      |       |      |       |
-|Desenvolver Layout do sistema| X     |  #    |    #  |     #  | #     |      |      |       |      |       |
-|Desenvolver CRUDs| X     |  #    |    #  |     #  | #     |     |    |       |      |       |
+|Elaborar ER| #     |  #    |    #  |      |     |    |      |       |      |       |
+|Elaborar diagrama de casos de uso| #     |  #    |    #  |    #   |   #   |      |      |       |      |       |
+|Desenvolver Layout do sistema| #     |  #    |    #  |     #  | #     |      |      |       |      |       |
+|Desenvolver CRUDs| #     |  #    |    #  |     #  | #     |     |    |       |      |       |
+
+** Legenda **
+
+X - Tarefas Prontas
+# - Tarefas a fazer
