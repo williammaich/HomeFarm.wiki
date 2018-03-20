@@ -73,7 +73,7 @@ A seguir serão apresentados os Requisitos Funcionais e os Requisitos Não-Funci
 |Desenvolver Layout do sistema| #     |  #    |    #  |     #  | #     |      |      |       |      |       |
 |Desenvolver CRUDs| #     |  #    |    #  |     #  | #     |     |    |       |      |       |
 
-** Legenda **
+## Legenda 
 
-X - Tarefas Prontas
-# - Tarefas a fazer
+* X - Tarefas Prontas
+* # - Tarefas a fazer 
