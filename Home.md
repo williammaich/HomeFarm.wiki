@@ -50,7 +50,8 @@ A seguir serão apresentados os Requisitos Funcionais e os Requisitos Não-Funci
 [RF 08] Gerenciar estoque (Criar, editar, excluir)  
 [RF 09] Realizar controle de estoque      
 [RF 10] Gerar relatórios de estoque 
-
+[RF 11] Gerenciar Fazendas
+[RF 12] Gerenciar Usuários
 
 ### Requisitos não Funcionais  
 
