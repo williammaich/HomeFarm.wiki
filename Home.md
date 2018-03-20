@@ -3,7 +3,7 @@
 ***
 
  Disciplina: TCC.  
- Professor: Ângelo Gonçalves da Luz.   
+ Professor: Me.Ângelo Gonçalves da Luz.   
  Orientador: Dr. Paulo Roberto Gomes Luzzardi.    
 
 ***
@@ -13,7 +13,7 @@
 
 ## Motivação/Justificativa  
 
-Como motivação principal deste trabalho, pretende-se melhorar o aprendizado de novas tecnologias, adaptação ao novo e o desenvolvimento de um sistema altamente necessário para o dia a dia de proprietários de animais de grande porte e de fazendas. Visando que esses proprietários tem uma certa dificuldade de controle desses animais em grande quantidade, assim ter um controle maior, assim facilitando e organizando de forma mais eficiente do que o uso de papeis e ter um alto controle de gastos e de saúde dos animais. O Sistema permitirá o cadastro de animais, ter gráficos de rendimento, ter um controle em relação as vacinações e doenças desses animais.
+Como motivação principal deste trabalho, pretende-se melhorar o aprendizado de novas tecnologias, adaptação ao novo e o desenvolvimento de um sistema altamente necessário para o dia a dia de proprietários de animais de grande porte e de fazendas. Visando que esses proprietários tem uma certa dificuldade de controle desses animais em grande quantidade, assim ter um controle maior, facilitando e organizando de forma mais eficiente do que o uso de papeis e ter um alto controle de gastos e de saúde dos animais. O Sistema permitirá o cadastro de animais, ter gráficos de rendimento, ter um controle em relação as vacinações e doenças desses animais.
 
 
 ## Objetivo Geral  
@@ -60,4 +60,15 @@ A seguir serão apresentados os Requisitos Funcionais e os Requisitos Não-Funci
 [RNF 04] Proprietário pode fazer controle de estoque   
 [RNF 05] Realizar backup diário  
 [RNF 06] Realizar log de todos os usuários  
-  
+
+## Cronograma
+
+| Atividade | Março | Abril | Maio | Junho | Julho | Agosto | Setembro | Outubro | Novembro | Dezembro |
+|:---------:|:-----:|:-----:|:----:|:-----:|:-----:|:------:|:--------:|:-------:|:--------:|:--------:|
+|Estudar linguagens| X     |  #    |    #  |     #  | #     |  #    |  #    |  #     |   #   |    #   |
+|Estudar rotinas do homem do campo| X    |  #    |    #  |     #  |   #   |      |      |       |      |       |
+|Levantamento de requisitos| X     |  #    |      |       |      |      |      |       |      |       |
+|Elaborar ER| X     |  #    |    #  |      |     |    |      |       |      |       |
+|Elaborar diagrama de casos de uso| X     |  #    |    #  |    #   |   #   |      |      |       |      |       |
+|Desenvolver Layout do sistema| X     |  #    |    #  |     #  | #     |      |      |       |      |       |
+|Desenvolver CRUDs| X     |  #    |    #  |     #  | #     |     |    |       |      |       |
