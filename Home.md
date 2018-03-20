@@ -65,15 +65,15 @@ A seguir serão apresentados os Requisitos Funcionais e os Requisitos Não-Funci
 
 | Atividade | Março | Abril | Maio | Junho | Julho | Agosto | Setembro | Outubro | Novembro | Dezembro |
 |:---------:|:-----:|:-----:|:----:|:-----:|:-----:|:------:|:--------:|:-------:|:--------:|:--------:|
-|Estudar linguagens| X     |  #    |    #  |     #  | #     |  #    |  #    |  #     |   #   |    #   |
-|Estudar rotinas do homem do campo| X    |  #    |    #  |     #  |   #   |      |      |       |      |       |
-|Levantamento de requisitos| X     |  #    |      |       |      |      |      |       |      |       |
-|Elaborar ER| #     |  #    |    #  |      |     |    |      |       |      |       |
-|Elaborar diagrama de casos de uso| #     |  #    |    #  |    #   |   #   |      |      |       |      |       |
-|Desenvolver Layout do sistema| #     |  #    |    #  |     #  | #     |      |      |       |      |       |
-|Desenvolver CRUDs| #     |  #    |    #  |     #  | #     |     |    |       |      |       |
+|Estudar linguagens| X     |  X   |    X  |     X  | X     |  X   |  X   |  X    |   X  |    X   |
+|Estudar rotinas do homem do campo| *    |  X   |    X  |     X  |   X   |      |      |       |      |       |
+|Levantamento de requisitos| *     |  X   |      |       |      |      |      |       |      |       |
+|Elaborar ER| X    |  X    |    X  |      |     |    |      |       |      |       |
+|Elaborar diagrama de casos de uso| X    |  X  |    X |    X   |   X   |      |      |       |      |       |
+|Desenvolver Layout do sistema| X     |  X    |    X  |     X  | X     |      |      |       |      |       |
+|Desenvolver CRUDs| X    |  X  |    X  |     X  | X     |     |    |       |      |       |
 
 ## Legenda 
 
-* X - Tarefas Prontas
-* # - Tarefas a fazer 
+* - Tarefas Prontas
+X - Tarefas a fazer 
