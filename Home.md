@@ -13,12 +13,12 @@
 
 ## Motivação/Justificativa  
 
-Como motivação principal deste trabalho, pretende-se melhorar o aprendizado de novas tecnologias, adaptação ao novo e o desenvolvimento de um sistema altamente necessário para o dia a dia de proprietários de animais de grande porte e de fazendas. Visando que esses proprietários tem uma certa dificuldade de controle desses animais em grande quantidade, assim ter um controle maior, facilitando e organizando de forma mais eficiente do que o uso de papeis e ter um alto controle de gastos e de saúde dos animais. O Sistema permitirá o cadastro de animais, ter gráficos de rendimento, ter um controle em relação as vacinações e doenças desses animais.
+Como motivação principal deste trabalho, pretende-se melhorar o aprendizado de novas tecnologias, adaptação ao novo e o desenvolvimento de um sistema altamente necessário para o dia a dia de proprietários de animais de grande porte e de fazendas. Visando que esses proprietários tem certa dificuldade de controle desses animais em grande quantidade, assim ter um controle maior, facilitando e organizando de forma mais eficiente do que o uso de papeis e ter um alto controle de gastos e de saúde dos animais. O Sistema permitirá o cadastro de animais, ter gráficos de rendimento, ter um controle em relação às vacinações e doenças desses animais.
 
 
 ## Objetivo Geral  
 
-O trabalho tem por objetivo geral desenvolver um programa para gerenciar animais do campo, assim incentivando ao homem do campo a utilização de novas ferramentas administrativas e tecnologias para facilitar a sua vida. O sistema permite fazer cadastros de animais, controle de gastos e estoque, controle com vacinações, controle de doenças, gerar relatorios de rendimento. O sistema contará com uma área administrativa para o proprietário. Com a programação do sistema e com o decorrer do semestre, desta forma, melhorando minhas habilidades de desenvolvimento e aprendendo a utilizar novas tecnologias.  
+O trabalho tem por objetivo geral desenvolver um programa para gerenciar animais do campo, assim incentivando ao homem do campo a utilização de novas ferramentas administrativas e tecnologias para facilitar a sua vida. O sistema permite fazer cadastros de animais, controle de gastos e estoque, controle com vacinações, controle de doenças, gerar relatórios de rendimento. O sistema contará com uma área administrativa para o proprietário. Com a programação do sistema e com o decorrer do semestre, desta forma, melhorando minhas habilidades de desenvolvimento e aprendendo a utilizar novas tecnologias.  
 
 ## Objetivos Específicos  
 
