@@ -64,8 +64,8 @@ A seguir serão apresentados os Requisitos Funcionais e os Requisitos Não-Funci
 
 ## Cronograma
 
-| Atividade | Março | Abril | Maio | Junho | Julho | Agosto | Setembro | Outubro | Novembro | Dezembro |
-|:---------:|:-----:|:-----:|:----:|:-----:|:-----:|:------:|:--------:|:-------:|:--------:|:--------:|
+| Atividade | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
+|:-------------:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |Estudar linguagens| o    |  o  |    o  |     o  | o    |  o  |  o  |  o   |   o |    o  |
 |Estudar rotinas do homem do campo|   X  |  o  |    o  |     o  |   o  |      |      |       |      |       |
 |Levantamento de requisitos|  X     |  o   |      |       |      |      |      |       |      |       |
