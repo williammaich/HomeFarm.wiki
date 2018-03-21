@@ -73,7 +73,7 @@ A seguir serão apresentados os Requisitos Funcionais e os Requisitos Não-Funci
 |Elaborar diagrama de casos de uso| o    |  o  |    o |    o   |   o   |      |      |       |      |       |
 |Desenvolver Layout do sistema| o     |  o    |    o  |     o  | o     |      |      |       |      |       |
 |Desenvolver CRUDs| o   |  o  |   o  |     o  | o     |     |    |       |      |       |
-|Desenvolver Sistema|    |  o  |   o  |     o  | o     |   o  |   o |    o   |    o  |     o  |
+|Desenvolver Sistema|  o  |  o  |   o  |     o  | o     |   o  |   o |    o   |    o  |     o  |
 
 ## Legenda 
 
