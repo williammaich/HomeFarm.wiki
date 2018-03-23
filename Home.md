@@ -2,19 +2,21 @@
 
 ***
 
- Disciplina: TCC.  
- Professor: Me.Ângelo Gonçalves da Luz.   
- Orientador: Dr. Paulo Roberto Gomes Luzzardi.    
+ Disciplina: TCC    
+ Professor: Me.Ângelo Gonçalves da Luz     
+ Orientador: Dr. Paulo Roberto Gomes Luzzardi      
 
 ***
 
 
-## HomeFarm - Gerenciamento de Animais do Campo.  
+## HomeFarm - Gerenciamento de Animais do Campo    
 
 ## Motivação/Justificativa  
 
-Como motivação principal deste trabalho, pretende-se melhorar o aprendizado de novas tecnologias, adaptação ao novo e o desenvolvimento de um sistema altamente necessário para o dia a dia de proprietários de animais de grande porte e de fazendas. Visando que esses proprietários tem certa dificuldade de controle desses animais em grande quantidade, assim ter um controle maior, facilitando e organizando de forma mais eficiente do que o uso de papeis e ter um alto controle de gastos e de saúde dos animais. O Sistema permitirá o cadastro de animais, ter gráficos de rendimento, ter um controle em relação às vacinações e doenças desses animais.
-
+ A motivação para o desenvolvimento deste sistema é facilitar a vida do homem do campo, assim fazendo com que o homem do campo comece a utilizar novas ferramentas e também diminuir o uso de papéis e também uma forma de organizar e controlar os custos, gerenciar seus animais de forma mais fina.
+ Hoje no campo muitos produtores e criadores têm muitos dados de seus animais em papéis, e muitos nem tem esse controle, por isso a criação deste sistema que assim de uma forma só centralizar esses cadastros e gerenciar de forma melhor assim tendo uma noção maior de seus gasto e de uma forma mais simples para diminuir.
+ Uma forma para centralizar essas informações é criando um sistema onde ele cadastre esses animais e gerencie, e que também mostre relatórios de lucros para assim facilitar os controles e gerir melhor sua fazenda. 
+  
 
 ## Objetivo Geral  
 
