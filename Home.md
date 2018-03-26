@@ -4,8 +4,9 @@
 
   **Disciplina:** TCC    
   **Professor:** Me.Ângelo Gonçalves da Luz     
-  **Orientador:** Dr. Paulo Roberto Gomes Luzzardi      
-
+  **Orientador:** Dr. Paulo Roberto Gomes Luzzardi    
+  **Discente:** William Maich Kolosque
+  
 ***
 
 
