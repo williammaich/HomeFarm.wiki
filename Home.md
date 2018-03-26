@@ -2,9 +2,9 @@
 
 ***
 
- Disciplina: TCC    
- Professor: Me.Ângelo Gonçalves da Luz     
- Orientador: Dr. Paulo Roberto Gomes Luzzardi      
+  **Disciplina:** TCC    
+  **Professor:** Me.Ângelo Gonçalves da Luz     
+  **Orientador:** Dr. Paulo Roberto Gomes Luzzardi      
 
 ***
 
