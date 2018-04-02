@@ -60,8 +60,7 @@ A seguir serão apresentados os Requisitos Funcionais e os Requisitos Não-Funci
 [RNF 02] Apenas o Proprietário pode gerar e visualizar relatórios   
 [RNF 03] Apenas o proprietário pode fazer cadastro de animais   
 [RNF 04] Proprietário pode fazer controle de estoque   
-[RNF 05] Realizar backup diário  
-[RNF 06] Realizar log de todos os usuários  
+[RNF 05] Realizar log de todos os usuários  
 
 ## Cronograma
 
