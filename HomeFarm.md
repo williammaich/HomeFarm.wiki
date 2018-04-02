@@ -19,7 +19,7 @@ A motivação para o desenvolvimento deste sistema é facilitar a vida do homem 
   
 
 ## Objetivo Geral  
-O trabalho tem por objetivo geral desenvolver um sistema para gerenciar animais, assim incentivando ao homem do campo a utilização de novas ferramentas administrativas e tecnologias para facilitar a sua vida. O sistema permite fazer cadastros de animais, controle de gastos e estoque, controle com vacinações, controle de doenças, gerar relatórios de rendimento. O sistema contará com uma área administrativa para o proprietário.
+O trabalho tem por objetivo geral desenvolver um sistema para gerenciar animais, assim incentivando ao homem do campo a utilização de novas ferramentas administrativas e tecnologias para facilitar a sua vida. O sistema permite fazer cadastros de animais, controle de gastos e estoque, controle com vacinações, controle de doenças, gerar relatórios de rendimento. O sistema contará com uma área administrativa para o proprietário. Foram estudados sistemas de outros tcc s como o do Muller de Souza(Sistema de controle rural) e o Thamires Mancílio(SysAgropec). 
 
 ## Objetivos Específicos  
 
@@ -40,8 +40,9 @@ da aplicação:
 A seguir serão apresentados os Requisitos Funcionais e os Requisitos Não-Funcionais  
 
 ### Requisitos Funcionais  
+detalhar
 
-[RF 01] Gerenciar Animais (Criar, editar, excluir)                                                                                 
+[RF 01] Gerenciar Animais (Criar, editar, excluir)         
 [RF 02] Gerenciamento de prenhes (data que foi coberta, estimativa de nascimento)     
 [RF 03] Gerenciar Vacinas (Criar, editar, excluir)       
 [RF 04] Controle de Doenças  
@@ -51,8 +52,8 @@ A seguir serão apresentados os Requisitos Funcionais e os Requisitos Não-Funci
 [RF 08] Gerenciar estoque (Criar, editar, excluir)  
 [RF 09] Realizar controle de estoque      
 [RF 10] Gerar relatórios de estoque   
-[RF 11] Gerenciar Fazendas  
-[RF 12] Gerenciar Usuários  
+[RF 11] Gerenciar Fazendas (Criar, editar, excluir)  
+[RF 12] Gerenciar Usuários (Criar, editar, excluir)
 
 ### Requisitos não Funcionais  
 
