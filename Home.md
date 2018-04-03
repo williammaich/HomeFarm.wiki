@@ -108,6 +108,7 @@ O gerenciamento de usuário é um cadastro de usuário, nele podemos cadastrar p
 |Elaborar diagrama de casos de uso| o    |  o  |    o |    o   |   o   |      |      |       |      |       |
 |Desenvolver Layout do sistema| o     |  o    |    o  |     o  | o     |      |      |       |      |       |
 |Desenvolver CRUDs| o   |  o  |   o  |     o  | o     |     |    |       |      |       |
+|Desenvolver Artigo|      |      |      |       | o     |     o |  o    |   o    |   o   |    o   |
 |Desenvolver Sistema|  o  |  o  |   o  |     o  | o     |   o  |   o |    o   |    o  |     o  |
 
 ## Legenda 
