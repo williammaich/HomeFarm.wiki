@@ -42,57 +42,57 @@ A seguir serão apresentados os Requisitos Funcionais e os Requisitos Não-Funci
 
 ### Requisitos Funcionais  
 
-[RF 01] Gerenciar Animais (Criar, editar, excluir)     
+**[RF 01] Gerenciar Animais (Criar, editar, excluir)**     
  O gerenciamento de animais de uma forma geral é o cadastro desses animais. onde podemos editar, cadastrar novos e excluir os registros desses animais, terá como campos tipo, nome, código, raça, nome da mãe, nome do pai, peso e sexo.
     
-[RF 02] Gerenciamento de prenhes (data que foi coberta, estimativa de nascimento)
+**[RF 02] Gerenciamento de prenhes (data que foi coberta, estimativa de nascimento)**
  O gerenciamento de prenhes é uma forma para termos o controle de quando o animal foi coberto e também ter uma estiamtiva de quando irá dar cria. Tera campos como data que foi coberta e estimativa de nascimento.
-     
-[RF 03] Gerenciar Vacinas (Criar, editar, excluir) 
+ 
+**[RF 03] Gerenciar Vacinas (Criar, editar, excluir) **
  O gerenciamento de vacinas será um controle de vacinas que os animais tomaram e dosses, terá campos para o tipo de vacina a data de vencimento e uma descrição de para que essa vacina serve.
        
-[RF 04] Controle de Doenças
+**[RF 04] Controle de Doenças**
  Uma forma de saber quais doenças o animal já teve, alguns sintomas e qual medicamento foi utilizado.
   
-[RF 05] Controle de Baixas
+**[RF 05] Controle de Baixas**
  O controle de baixas pode ser visto de duas formas uma como um indicativo que certo animal morreu e qual a doença que matou, e outra forma os animais que foram vendidos e para onde foi vendido.
    
 [RF 06] Gerar relatórios de lucratividade
  Os relatórios de lucratividade são relatórios de quanto se lucra com esses animais será demonstrado da forma de gráficos.
                                                                             
-[RF 07] Gerar relatórios de produção
+**[RF 07] Gerar relatórios de produção**
  Os relatórios de produção será mostrado em gráficos e qual o rendimento desses animais e comparativos de quais que produzem mais. 
                                                                                        
-[RF 08] Gerenciar estoque (Criar, editar, excluir)
+**[RF 08] Gerenciar estoque (Criar, editar, excluir)**
 O gerencimaneto de estoque será para cadastrar o que se tem de alimento e poder controlar melhor esse estoque e ter uma estimativa de tempo e duração desse alimento. 
   
-[RF 09] Realizar controle de estoque
+**[RF 09] Realizar controle de estoque**
 O controle de estoque será para ver a validade do que se tem em estoque e ter avisos de quando está baixo.
       
-[RF 10] Gerar relatórios de estoque   
+**[RF 10] Gerar relatórios de estoque**   
 Os relatorios de estoque será para mostrar o quanto está sendo consumido e o que está mais sendo gasto em um mês.
 
-[RF 11] Gerenciar Fazendas (Criar, editar, excluir)
+**[RF 11] Gerenciar Fazendas (Criar, editar, excluir)**
 O gerenciamento de fazenda será um cadastro dos locais onde estão os animais e poderá ter mais de uma fazenda para um mesmo proprietário. Terá campos como pais, estado, cidade, cep, endereço, número e campos não obrigatórios para preenchimento será hectares e quantidades de animais.
   
-[RF 12] Gerenciar Usuários (Criar, editar, excluir)
+**[RF 12] Gerenciar Usuários (Criar, editar, excluir)**
 O gerenciamento de usuário é um cadastro de usuário, nele podemos cadastrar por nome, idade, sexo, email, senha, telefone, endereço e nivel de acesso. O nivel de acesso é para saber se é o produtor ou o funcionário. Pois o funcionário tera algumas limitações e não poderá fazer qualquer coisa no sistema.
 
 ### Requisitos não Funcionais  
 
-[RNF 01] Sistema Web  
+**[RNF 01] Sistema Web**  
  O sistema funcionara dependente da internet, pois ele é um sistema completamente web.
 
-[RNF 02] Apenas o Proprietário pode gerar e visualizar relatórios
+**[RNF 02] Apenas o Proprietário pode gerar e visualizar relatórios**
  Os relátórios serão apenas gerados e vistos pelo proprietário, pois o funcionário pode agir de má fé e fazer algumas alterações.
    
-[RNF 03] O proprietário e os funcinários podem fazer cadastro de animais
+**[RNF 03] O proprietário e os funcinários podem fazer cadastro de animais**
  Os cadastros podem ser feito por ambos usuários. 
    
-[RNF 04] Proprietário pode fazer controle de estoque 
+**[RNF 04] Proprietário pode fazer controle de estoque** 
  O proprietário pode fazer controle de estoque pois assim pode ter um controle de quanto está sendo consumido. O funcionário apenas recebe notificações de falta de determinado alimento.
   
-[RNF 05] Realizar log de todos os usuários  
+**[RNF 05] Realizar log de todos os usuários**  
  Os logs de usuário para saber se os funcionários estão utilizando o sistema.
 
 
