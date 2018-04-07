@@ -100,16 +100,16 @@ O gerenciamento de usuário é um cadastro de usuário, nele podemos cadastrar p
 
 | Atividade | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |:-------------:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|Estudar linguagens| o    |  o  |    o  |     o  | o    |  o  |  o  |  o   |   o |    o  |
+|Estudar linguagens| x    |  o  |    o  |     o  | o    |  o  |  o  |  o   |   o |    o  |
 |Estudar rotinas do homem do campo|   X  |  o  |    o  |     o  |   o  |      |      |       |      |       |
 |Estudar sistemas semelhantes| X  |  o  |    o  |     o  |   o  |      |      |       |      |       |
 |Levantamento de requisitos|  X     |  o   |      |       |      |      |      |       |      |       |
-|Elaborar ER| o    |  o    |    o  |      |     |    |      |       |      |       |
-|Elaborar diagrama de casos de uso| o    |  o  |    o |    o   |   o   |      |      |       |      |       |
-|Desenvolver Layout do sistema| o     |  o    |    o  |     o  | o     |      |      |       |      |       |
-|Desenvolver CRUDs| o   |  o  |   o  |     o  | o     |     |    |       |      |       |
+|Elaborar ER| x    |  o    |    o  |      |     |    |      |       |      |       |
+|Elaborar diagrama de casos de uso| x    |  o  |    o |    o   |   o   |      |      |       |      |       |
+|Desenvolver Layout do sistema| x     |  o    |    o  |     o  | o     |      |      |       |      |       |
+|Desenvolver CRUDs| x   |  o  |   o  |     o  | o     |     |    |       |      |       |
 |Desenvolver Artigo|      |      |      |       | o     |     o |  o    |   o    |   o   |    o   |
-|Desenvolver Sistema|  o  |  o  |   o  |     o  | o     |   o  |   o |    o   |    o  |     o  |
+|Desenvolver Sistema|  x  |  o  |   o  |     o  | o     |   o  |   o |    o   |    o  |     o  |
 
 ## Legenda 
 
