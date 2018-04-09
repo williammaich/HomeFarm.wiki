@@ -58,10 +58,10 @@ A seguir serão apresentados os Requisitos Funcionais e os Requisitos Não-Funci
  O controle de baixas pode ser visto de duas formas uma como um indicativo que certo animal morreu e qual a doença que matou, e outra forma os animais que foram vendidos e para onde foi vendido.
    
 **[RF 06] Gerar relatórios de lucratividade**  
- Os relatórios de lucratividade são relatórios de quanto se lucra com esses animais será demonstrado da forma de gráficos.
+ Os relatórios de lucratividade são relatórios de quanto se lucra com esses animais, será demonstrado na forma de gráficos.
                                                                             
 **[RF 07] Gerar relatórios de produção**    
- Os relatórios de produção será mostrado em gráficos e qual o rendimento desses animais e comparativos de quais que produzem mais. 
+ Os relatórios de produção serão demonstrado na forma de gráficos e será mostrado qual o rendimento desses animais e comparativos de quais que produzem mais. 
                                                                                        
 **[RF 08] Gerenciar estoque (Criar, editar, excluir)**  
 O gerenciamento de estoque será para cadastrar o que se tem de alimento e poder controlar melhor esse estoque e ter uma estimativa de tempo e duração desse alimento. 
