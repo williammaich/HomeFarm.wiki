@@ -80,19 +80,22 @@ O gerenciamento de usuário é um cadastro de usuário, nele podemos cadastrar p
 
 ### Requisitos não Funcionais  
 
-**[RNF 01] Sistema Web**  
- O sistema funcionara dependente da internet, pois ele é um sistema completamente web.
+**[RNF 01] Sistema Desktop**  
+ O sistema funcionara em desktop independente de rede de internet.
 
-**[RNF 02] Apenas o Proprietário pode gerar e visualizar relatórios**    
+**[RNF 02] Sistema Operacional Windows**
+ O Sistema rodará no sistema operacional windows apartir das versões do windows 7 até as mais atuais.
+
+**[RNF 03] Apenas o Proprietário pode gerar e visualizar relatórios**    
  Os relátórios serão apenas gerados e vistos pelo proprietário, pois o funcionário pode agir de má fé e fazer algumas alterações.
    
-**[RNF 03] O proprietário e os funcinários podem fazer cadastro de animais**    
+**[RNF 04] O proprietário e os funcinários podem fazer cadastro de animais**    
  Os cadastros podem ser feito por ambos usuários. 
    
-**[RNF 04] Proprietário pode fazer controle de estoque**   
+**[RNF 05] Proprietário pode fazer controle de estoque**   
  O proprietário pode fazer controle de estoque pois assim pode ter um controle de quanto está sendo consumido. O funcionário apenas recebe notificações de falta de determinado alimento.
   
-**[RNF 05] Realizar log de todos os usuários**    
+**[RNF 06] Realizar log de todos os usuários**    
  Os logs de usuário para saber se os funcionários estão utilizando o sistema.
 
 
