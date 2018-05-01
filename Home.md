@@ -98,6 +98,18 @@ O gerenciamento de usuário é um cadastro de usuário, nele podemos cadastrar p
 **[RNF 06] Realizar log de todos os usuários**    
  Os logs de usuário para saber se os funcionários estão utilizando o sistema.
 
+## Diagrama casos de uso
+
+![casos de uso homefarm](https://user-images.githubusercontent.com/22719369/39483897-412afff4-4d4a-11e8-89b2-90ef8f3d772c.png)
+
+
+
+## Diagrama ER
+
+
+![homefarm](https://user-images.githubusercontent.com/22719369/39483868-279a75b0-4d4a-11e8-80df-c2aa0a12c11d.png)
+
+
 
 ## Cronograma
 
