@@ -3,7 +3,7 @@
 ***
 
   **Disciplina:** TCC    
-  **Professor:** Me.Ângelo Gonçalves da Luz     
+  **Professor:** Me. Ângelo Gonçalves da Luz     
   **Orientador:** Dr. Paulo Roberto Gomes Luzzardi    
   **Discente:** William Maich Kolosque
   
@@ -19,7 +19,7 @@ A motivação para o desenvolvimento deste sistema é facilitar a vida do homem 
   
 
 ## Objetivo Geral  
-O trabalho tem por objetivo geral desenvolver um sistema para gerenciar animais, assim incentivando ao homem do campo a utilização de novas ferramentas administrativas e tecnologias para facilitar a sua vida. O sistema permite fazer cadastros de animais, controle de gastos e estoque, controle com vacinações, controle de doenças, gerar relatórios de rendimento. O sistema contará com uma área administrativa para o proprietário. Foram estudados sistemas de outros tcc s como o do Muller de Souza(Sistema de controle rural) e o Thamires Mancílio(SysAgropec). 
+O trabalho tem por objetivo geral desenvolver um sistema para gerenciar animais, assim incentivando ao homem do campo a utilização de novas ferramentas administrativas e tecnologias para facilitar a sua vida. O sistema permite fazer cadastros de animais, controle de gastos e estoque, controle com vacinações, controle de doenças, gerar relatórios de rendimento. 
 
 ## Objetivos Específicos  
 
@@ -33,12 +33,12 @@ da aplicação:
 * Elaborar diagrama ER  
 * Elaborar diagrama de casos de uso  
 * Layout do sistema  
-* Desenvolvimento de CRUDs  
+* Desenvolvimento de CRUD's  
 * Desenvolver o sistema  
 
 
 ## Requisitos  
-A seguir serão apresentados os Requisitos Funcionais e os Requisitos Não-Funcionais. Os seguintes requisitos foram levantado com a tecnica de observação da rotina e entre conversas com pessoas que trabalham no campo para saber sobre suas necessidades.  
+A seguir serão apresentados os Requisitos Funcionais e os Requisitos Não-Funcionais. Os seguintes requisitos foram levantados com a técnica de observação da rotina e entre conversas com pessoas que trabalham no campo para saber sobre suas necessidades.  
 
 ### Requisitos Funcionais  
 
@@ -100,18 +100,23 @@ O gerenciamento de usuário é um cadastro de usuário, nele podemos cadastrar p
 
 ## Diagrama casos de uso
 
+A seguir, é apresentado o Diagrama de Casos de Usos do sistema proposto:
+
 ![casos de uso homefarm](https://user-images.githubusercontent.com/22719369/39483897-412afff4-4d4a-11e8-89b2-90ef8f3d772c.png)
 
 
 
 ## Diagrama ER
 
+A seguir, é apresentado o Diagrama ER do sistema proposto:
 
 ![homefarm](https://user-images.githubusercontent.com/22719369/39483868-279a75b0-4d4a-11e8-80df-c2aa0a12c11d.png)
 
 
 
 ## Cronograma
+
+A seguir, é apresentado o Cronograma do sistema proposto:
 
 | Atividade | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |:-------------:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
