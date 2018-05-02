@@ -36,6 +36,13 @@ da aplicação:
 * Desenvolvimento de CRUD's  
 * Desenvolver o sistema  
 
+## Tecnologias
+
+As tecnologias utilizadas no projeto são:
+
+ * C#
+ * Mysql 
+
 
 ## Requisitos  
 A seguir serão apresentados os Requisitos Funcionais e os Requisitos Não-Funcionais. Os seguintes requisitos foram levantados com a técnica de observação da rotina e entre conversas com pessoas que trabalham no campo para saber sobre suas necessidades.  
