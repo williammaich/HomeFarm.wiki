@@ -42,6 +42,7 @@ As tecnologias utilizadas no projeto são:
 
  * C#
  * Mysql 
+ * IDE Visual studio
 
 
 ## Requisitos  
