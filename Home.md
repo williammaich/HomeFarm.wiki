@@ -43,6 +43,7 @@ As tecnologias utilizadas no projeto são:
  * C#
  * Mysql 
  * IDE Visual studio
+ * Xampp
 
 
 ## Requisitos  
@@ -120,7 +121,33 @@ A seguir, é apresentado o Diagrama ER do sistema proposto:
 
 ![bdhomefarm](https://user-images.githubusercontent.com/22719369/39544334-20b25f6c-4e24-11e8-95e8-e3fcc6cb85cc.png)
 
-[Zoom](https://www.dropbox.com/s/powq6fydjfgdn80/homefarm.png?dl=0)
+[Zoom](https://www.dropbox.com/s/n5fgphyyiszzaq9/bdhomefarm.png?dl=0)
+
+Tabelas
+
+Tabela Propriedade:
+Na tabela propriedade temos todos os campos para localizar uma determinada propriedade onde cada usuário(gerenciador) pode ter mais de uma propriedade.
+
+Tabela Usuário:
+Na tabela usuário temos onde vai ser colocado o login para ter acesso ao sistema e onde temos um campo para por quem é administrador ou não.
+
+Tabela Animais:
+Na tabela animais é feito o cadastro dos animais desde nome ao tipo desse determinado animal.
+
+Tabela Raça:
+Na tabela raça é onde determinamos a raça de cada animal.
+
+Tabelas Ovino, Bovino, Suíno e Equino:
+Tabelas referente aos tipos de animais.
+
+Tabela Medicamento:
+Tabela referente aos medicamentos em estoque e aplicação em animais.
+
+Tabela Aplicação de Medicamento:
+Tabela referente a aplicação de medicamento em animais e quem aplicou.
+
+Tabela Ração:
+Tabela referente a quantidade de ração em estoque.
 
 ## Cronograma
 
