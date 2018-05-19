@@ -123,30 +123,30 @@ A seguir, é apresentado o Diagrama ER do sistema proposto:
 
 [Zoom](https://www.dropbox.com/s/n5fgphyyiszzaq9/bdhomefarm.png?dl=0)
 
-Tabelas
+**Tabelas**
 
-Tabela Propriedade:
+**Tabela Propriedades:**
 Na tabela propriedade temos todos os campos para localizar uma determinada propriedade onde cada usuário(gerenciador) pode ter mais de uma propriedade.
 
-Tabela Usuário:
+**Tabela Usuário:**
 Na tabela usuário temos onde vai ser colocado o login para ter acesso ao sistema e onde temos um campo para por quem é administrador ou não.
 
-Tabela Animais:
+**Tabela Animais:**
 Na tabela animais é feito o cadastro dos animais desde nome ao tipo desse determinado animal.
 
-Tabela Raça:
+**Tabela Raça:**
 Na tabela raça é onde determinamos a raça de cada animal.
 
-Tabelas Ovino, Bovino, Suíno e Equino:
+**Tabelas Ovino, Bovino, Suíno e Equino:**
 Tabelas referente aos tipos de animais.
 
-Tabela Medicamento:
+**Tabela Medicamento:**
 Tabela referente aos medicamentos em estoque e aplicação em animais.
 
-Tabela Aplicação de Medicamento:
+**Tabela Aplicação de Medicamento:**
 Tabela referente a aplicação de medicamento em animais e quem aplicou.
 
-Tabela Ração:
+**Tabela Ração:**
 Tabela referente a quantidade de ração em estoque.
 
 ## Cronograma
@@ -155,16 +155,16 @@ A seguir, é apresentado o Cronograma do sistema proposto:
 
 | Atividade | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |:-------------:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|Estudar linguagens| X   |  o  |    o  |     o  | o    |  o  |  o  |  o   |   o |    o  |
-|Estudar rotinas do homem do campo|   X  |  o  |    o  |     o  |   o  |      |      |       |      |       |
-|Estudar sistemas semelhantes| X  |  o  |    o  |     o  |   o  |      |      |       |      |       |
-|Levantamento de requisitos|  X     |  o   |      |       |      |      |      |       |      |       |
-|Elaborar ER|  X   |  o    |    o  |      |     |    |      |       |      |       |
-|Elaborar diagrama de casos de uso| X    |  o  |    o |    o   |   o   |      |      |       |      |       |
-|Desenvolver Layout do sistema| X     |  o    |    o  |     o  | o     |      |      |       |      |       |
-|Desenvolver CRUDs| X   |  o  |   o  |     o  | o     |     |    |       |      |       |
+|Estudar linguagens| X   |  X |    o  |     o  | o    |  o  |  o  |  o   |   o |    o  |
+|Estudar rotinas do homem do campo|   X  |  X  |    o  |     o  |   o  |      |      |       |      |       |
+|Estudar sistemas semelhantes| X  |  X  |    o  |     o  |   o  |      |      |       |      |       |
+|Levantamento de requisitos|  X     |  X   |      |       |      |      |      |       |      |       |
+|Elaborar ER|  X   |  X    |    o  |      |     |    |      |       |      |       |
+|Elaborar diagrama de casos de uso| X    |  X  |    o |    o   |   o   |      |      |       |      |       |
+|Desenvolver Layout do sistema| X     |  X    |    o  |     o  | o     |      |      |       |      |       |
+|Desenvolver CRUDs| X   |  X  |   o  |     o  | o     |     |    |       |      |       |
 |Desenvolver Artigo|      |      |      |       | o     |     o |  o    |   o    |   o   |    o   |
-|Desenvolver Sistema|  X  |  o  |   o  |     o  | o     |   o  |   o |    o   |    o  |     o  |
+|Desenvolver Sistema|  X  |  X  |   o  |     o  | o     |   o  |   o |    o   |    o  |     o  |
 
 ## Legenda 
 
