@@ -125,13 +125,13 @@ A seguir, é apresentado o Diagrama ER do sistema proposto:
 
 **Tabelas**
 
-**Tabela Propriedades:**
+**Tabela Propriedade:**
 Na tabela propriedade temos todos os campos para localizar uma determinada propriedade onde cada usuário(gerenciador) pode ter mais de uma propriedade.
 
 **Tabela Usuário:**
 Na tabela usuário temos onde vai ser colocado o login para ter acesso ao sistema e onde temos um campo para por quem é administrador ou não.
 
-**Tabela Animais:**
+**Tabela Animal:**
 Na tabela animais é feito o cadastro dos animais desde nome ao tipo desse determinado animal.
 
 **Tabela Raça:**
