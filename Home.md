@@ -155,18 +155,75 @@ A seguir, é apresentado o Cronograma do sistema proposto:
 
 | Atividade | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |:-------------:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|Estudar linguagens| X   |  X |    o  |     o  | o    |  o  |  o  |  o   |   o |    o  |
-|Estudar rotinas do homem do campo|   X  |  X  |    o  |     o  |   o  |      |      |       |      |       |
-|Estudar sistemas semelhantes| X  |  X  |    o  |     o  |   o  |      |      |       |      |       |
+|Estudar linguagens| X   |  X |    X |    X   |     |    |    |     |    |      |
+|Estudar rotinas do homem do campo|   X  |  X  |    X  |       |     |      |      |       |      |       |
+|Estudar sistemas semelhantes| X  |  X  |    X  |    X   |     |      |      |       |      |       |
 |Levantamento de requisitos|  X     |  X   |      |       |      |      |      |       |      |       |
-|Elaborar ER|  X   |  X    |    o  |      |     |    |      |       |      |       |
-|Elaborar diagrama de casos de uso| X    |  X  |    o |    o   |   o   |      |      |       |      |       |
-|Desenvolver Layout do sistema| X     |  X    |    o  |     o  | o     |      |      |       |      |       |
-|Desenvolver CRUDs| X   |  X  |   o  |     o  | o     |     |    |       |      |       |
+|Elaborar ER|  X   |  X    |    X  |    X  |     |    |      |       |      |       |
+|Elaborar diagrama de casos de uso| X    |  X  |    X |      |      |      |      |       |      |       |
+|Desenvolver Layout do sistema| X     |  X    |    X  |     X  | o     |      |      |       |      |       |
+|Desenvolver CRUDs| X   |  X  |   X  |     o  | o     |     |    |       |      |       |
 |Desenvolver Artigo|      |      |      |       | o     |     o |  o    |   o    |   o   |    o   |
-|Desenvolver Sistema|  X  |  X  |   o  |     o  | o     |   o  |   o |    o   |    o  |     o  |
+|Desenvolver Sistema|  X  |  X  |   X  |     X  | o     |   o  |   o |    o   |    o  |     o  |
 
 ## Legenda 
 
  X - Tarefas Prontas   
  o - Tarefas a fazer 
+
+
+## Layout do sistema
+
+Na imagem 1.0 temos a apresentação da tela de login onde o usuário pode fazer seu registro caso não tenha, recuperar senha, e logar no sistema.
+
+![01](https://user-images.githubusercontent.com/22719369/42008498-3da7eac4-7a5c-11e8-8559-122f94b5a0d2.png)
+1.0 Tela de Login
+
+Na imagem 1.1 temos a tela de registro onde o usuário pode fazer o seu primeiro registro no sistema.
+
+![02](https://user-images.githubusercontent.com/22719369/42008525-61c901f4-7a5c-11e8-8d39-994e9d7951d0.png)
+1.1 Tela de Registro
+
+Na imagem 1.2 temos uma tela de cadastros, a tela de cadastro de animais, pode cadastrar um animal, editar, apagar algum registro e buscar no banco.
+
+![03](https://user-images.githubusercontent.com/22719369/42008548-7b48d956-7a5c-11e8-88ea-062d7371e853.png)
+1.2 Tela de Cadastros de Animais
+
+Na imagem 1.3 temos a tela de cadastro de usuários aqui podemos definir se o usuário é administrador do sistema ou apenas um funcionário.
+
+![04](https://user-images.githubusercontent.com/22719369/42008569-9b42237a-7a5c-11e8-9a17-7829f95c02e4.png)
+1.3 Tela de Cadastros de Usuários
+
+Na imagem 1.4 temos a tela de listagem de animais do tipo bovino, nela tras todos os registros do tipo bovino.
+
+![05](https://user-images.githubusercontent.com/22719369/42008590-c21cde22-7a5c-11e8-9c98-9cf468276e2e.png)
+1.4 Tela de Listagem de Animais Bovinos
+
+Na imagem 1.5 temos a tela de listagem de animais do tipo equino, nela tras todos os registros do tipo equino.
+
+![06](https://user-images.githubusercontent.com/22719369/42008602-d80c5866-7a5c-11e8-9206-47c510e98b60.png)
+1.5 Tela de Listagem de Animais Equinos
+
+
+## Sistemas Similares
+
+Após pesquisas feitas, foram encontrado alguns sistemas como referência, o [Perfarm](https://www.perfarm.com/) sistema gratuito para gerir e controlar os gastos do campo. _**Uboi**_ aplicativo que ajuda na compra e venda de animais.
+O _**Perfarm**_ é uma ferramenta bem completa com plano gratuito para uso, nesta ferramenta o proprietário é capaz de gerir seu negócio com mais facilidade e tranquilidade, onde pode usar um _smartphone_ para determinadas tarefas. Porém o foco maior do _Perfam_ é o lucro ou seja não é um foco maior no rebanho e nos animais e sim uma forma mais financeira de gerir. 
+
+
+## Referências
+
+* Wagner, B. (2015). Disponível em:
+<https://docs.microsoft.com/pt-br/dotnet/csharp/gettingstarded/introduction-to-the-cshrp-language-and-the-net-framework>Acesso em 05-05-2018
+
+* Microsoft. Disponível em:
+<https://docs.microsoft.com/pt-br/dotnet/csharp/language-reference/keywords/bool> Acesso em 06-04-2018
+
+* Microsoft. Disponível em:
+<https://docs.microsoft.com/pt-br/dotnet/csharp/language-reference/keywords/reference-tables-for-types>Acesso em 06-04-2018
+
+* Microsoft, Develop network. Disponível em:
+<https://msdn.microsoft.com/pt-BR/library/hbsty6z7.aspx> Acesso em 10-05-2018
+
+* Perfarm. Disponível em:
+<https://www.perfarm.com/> Acessado em 21-03-2018
