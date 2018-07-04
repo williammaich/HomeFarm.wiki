@@ -134,9 +134,6 @@ Na tabela usuário temos onde vai ser colocado o login para ter acesso ao sistem
 **Tabela Animal:**
 Na tabela animais é feito o cadastro dos animais desde nome ao tipo desse determinado animal.
 
-**Tabela Raça:**
-Na tabela raça é onde determinamos a raça de cada animal.
-
 **Tabelas Ovino, Bovino, Suíno e Equino:**
 Tabelas referente aos tipos de animais.
 
