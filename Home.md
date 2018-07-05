@@ -119,9 +119,9 @@ A seguir, é apresentado o Diagrama de Casos de Usos do sistema proposto:
 
 A seguir, é apresentado o Diagrama ER do sistema proposto:
 
-![homfjunho](https://user-images.githubusercontent.com/22719369/42009030-e8d9f9da-7a5e-11e8-8efe-0c636bf7d774.png)
+![homfjunho](https://user-images.githubusercontent.com/22719369/42297876-d9eef784-7fd8-11e8-84dc-d28c899d2f83.png)
 
-[Zoom](https://www.dropbox.com/s/9be7aby4if0pdu4/homfjunho.png?dl=0)
+[Zoom](https://www.dropbox.com/home?preview=hftcc.png)
 
 **Tabelas**
 
