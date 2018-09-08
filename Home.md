@@ -111,9 +111,9 @@ O gerenciamento de usuário é um cadastro de usuário, nele podemos cadastrar p
 
 A seguir, é apresentado o Diagrama de Casos de Usos do sistema proposto:
 
-![casos de uso homefarm](https://user-images.githubusercontent.com/22719369/39483897-412afff4-4d4a-11e8-89b2-90ef8f3d772c.png)
+![casos de uso homefarm](https://www.dropbox.com/s/60mdwhs1uv2cs0m/BANCO%20HOMEFARM.png?dl=0)
 
-[Zoom](https://www.dropbox.com/s/3wkfhtihkdu9olv/casos%20de%20uso%20homefarm.png?dl=0)
+[Zoom](https://www.dropbox.com/s/60mdwhs1uv2cs0m/BANCO%20HOMEFARM.png?dl=0)
 
 ## Diagrama ER
 
