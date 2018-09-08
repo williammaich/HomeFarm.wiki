@@ -119,9 +119,9 @@ A seguir, é apresentado o Diagrama de Casos de Usos do sistema proposto:
 
 A seguir, é apresentado o Diagrama ER do sistema proposto:
 
-![homfjunho](https://user-images.githubusercontent.com/22719369/42297876-d9eef784-7fd8-11e8-84dc-d28c899d2f83.png)
+![homfjunho](https://www.dropbox.com/s/1wli18xegxac5ov/commodoro%20pet%20video%20do%20funcionamento.url?dl=0)
 
-[Zoom](https://www.dropbox.com/home?preview=hftcc.png)
+[Zoom](https://www.dropbox.com/s/1wli18xegxac5ov/commodoro%20pet%20video%20do%20funcionamento.url?dl=0)
 
 **Tabelas**
 
