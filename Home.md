@@ -111,15 +111,15 @@ O gerenciamento de usuário é um cadastro de usuário, nele podemos cadastrar p
 
 A seguir, é apresentado o Diagrama de Casos de Usos do sistema proposto:
 
-![casos de uso homefarm](https://www.dropbox.com/s/60mdwhs1uv2cs0m/BANCO%20HOMEFARM.png?dl=0)
+![casos de uso homefarm](https://user-images.githubusercontent.com/22719369/45255016-d6149580-b357-11e8-94d5-9a9dc4eafd61.png)
 
-[Zoom](https://www.dropbox.com/s/60mdwhs1uv2cs0m/BANCO%20HOMEFARM.png?dl=0)
+[Zoom](https://www.dropbox.com/s/l6smvaemf3cohhg/casos%20de%20uso%20homefarm.png?dl=0)
 
 ## Diagrama ER
 
 A seguir, é apresentado o Diagrama ER do sistema proposto:
 
-![homfjunho](https://www.dropbox.com/s/60mdwhs1uv2cs0m/BANCO%20HOMEFARM.png?dl=0)
+![banco homefarm](https://user-images.githubusercontent.com/22719369/45254970-54bd0300-b357-11e8-96c2-c9b42a2ebd11.png)
 
 [Zoom](https://www.dropbox.com/s/60mdwhs1uv2cs0m/BANCO%20HOMEFARM.png?dl=0)
 
