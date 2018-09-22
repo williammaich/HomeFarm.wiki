@@ -146,6 +146,15 @@ Tabela referente à aplicação de medicamento em animais e quem aplicou.
 **Tabela Ração:**
 Tabela referente à quantidade de ração em estoque.
 
+**Tabela Raça:**
+Tabela para cadastro das raças.
+
+**Tabela Produção:**
+Utilizada para salvar dados da produção dos animais.
+
+**Tabela Lote:**
+Serve para salvar dados dos lotes de medicamentos e de ração.
+
 ## Cronograma
 
 A seguir, é apresentado o Cronograma do sistema proposto:
@@ -173,16 +182,33 @@ A seguir, é apresentado o Cronograma do sistema proposto:
 
 Na imagem 1.0 temos a apresentação da tela de login onde o usuário pode fazer seu registro caso não tenha, recuperar senha, e logar no sistema.
 
+Antiga
+
 ![01](https://user-images.githubusercontent.com/22719369/42008498-3da7eac4-7a5c-11e8-8559-122f94b5a0d2.png)
 1.0 Tela de Login
 
+Nova
+![login](https://user-images.githubusercontent.com/22719369/45912153-760bfd80-bdf3-11e8-8f7f-e6882e1fc598.png)
+
+
 Na imagem 1.1 temos a tela de registro onde o usuário pode fazer o seu primeiro registro no sistema.
+
+Antiga
 
 ![02](https://user-images.githubusercontent.com/22719369/42008525-61c901f4-7a5c-11e8-8d39-994e9d7951d0.png)
 1.1 Tela de Registro
 
+Nova
+
+![registro](https://user-images.githubusercontent.com/22719369/45912177-b3708b00-bdf3-11e8-99b0-bb31fe6faf7b.png)
+
+Antiga
 ![03](https://user-images.githubusercontent.com/22719369/42008548-7b48d956-7a5c-11e8-88ea-062d7371e853.png)
 1.2 Tela de Cadastros de Animais
+
+Nova
+![cadastros](https://user-images.githubusercontent.com/22719369/45912187-d26f1d00-bdf3-11e8-96cd-f193ba566d03.png)
+![cadastro de animais](https://user-images.githubusercontent.com/22719369/45912189-d307b380-bdf3-11e8-9b63-be9183e869b0.png)
 
 Na imagem 1.3 temos a tela de cadastro de usuários aqui podemos definir se o usuário é administrador do sistema ou apenas um funcionário.
 
@@ -194,10 +220,21 @@ Na imagem 1.4 temos a tela de listagem de animais do tipo bovino, ela traz todos
 ![05](https://user-images.githubusercontent.com/22719369/42008590-c21cde22-7a5c-11e8-9c98-9cf468276e2e.png)
 1.4 Tela de Listagem de Animais Bovinos
 
+Antiga 
 Na imagem 1.5 temos a tela de listagem de animais do tipo equino, ela traz todos os registros do tipo equino.
 
 ![06](https://user-images.githubusercontent.com/22719369/42008602-d80c5866-7a5c-11e8-9206-47c510e98b60.png)
 1.5 Tela de Listagem de Animais Equinos
+
+Nova
+
+
+![listagem](https://user-images.githubusercontent.com/22719369/45912202-ea46a100-bdf3-11e8-8c17-c6e400a28d6a.png)
+
+
+Tela Menu Principal
+
+![menuprincipal](https://user-images.githubusercontent.com/22719369/45912207-04807f00-bdf4-11e8-80ab-c8e49fd85271.png)
 
 
 ## Sistemas Similares
