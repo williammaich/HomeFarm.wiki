@@ -119,9 +119,10 @@ A seguir, é apresentado o Diagrama de Casos de Usos do sistema proposto:
 
 A seguir, é apresentado o Diagrama ER do sistema proposto:
 
-![home1609](https://user-images.githubusercontent.com/22719369/45597713-96c4f500-b9a6-11e8-8f11-51f9a1360b4d.png)
+![bancoatualizado26-10](https://user-images.githubusercontent.com/22719369/47587437-39bf4600-d939-11e8-866f-98dfbb3d62e3.png)
 
-[Zoom](https://www.dropbox.com/s/p00fbt8nvsw788m/home1609.png?dl=0)
+
+[Zoom](https://www.dropbox.com/s/emorthef3o8ho7n/BancoAtualizado26-10.png?dl=0)
 
 **Tabelas**
 
