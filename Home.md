@@ -169,9 +169,9 @@ A seguir, é apresentado o Cronograma do sistema proposto:
 |Elaborar ER|  X   |  X    |    X  |    X  |     |    |      |       |      |       |
 |Elaborar diagrama de casos de uso| X    |  X  |    X |      |      |      |      |       |      |       |
 |Desenvolver Layout do sistema| X     |  X    |    X  |     X  | X     |      |      |       |      |       |
-|Desenvolver CRUDs| X   |  X  |   X  |     X | X     |   o  |    |       |      |       |
-|Desenvolver Artigo|      |      |      |       | o     |     o |  o    |   o    |   o   |    o   |
-|Desenvolver Sistema|  X  |  X  |   X  |     X  | X     |   o  |   o |    o   |    o  |     o  |
+|Desenvolver CRUDs| X   |  X  |   X  |     X | X     |   X  |    |       |      |       |
+|Desenvolver Artigo|      |      |      |       | X     |     X |  X    |   X    |   o   |    o   |
+|Desenvolver Sistema|  X  |  X  |   X  |     X  | X     |   X  |   X |    X |    o  |     o  |
 
 ## Legenda 
 
