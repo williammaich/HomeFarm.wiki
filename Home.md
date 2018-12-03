@@ -51,41 +51,43 @@ A seguir serão apresentados os Requisitos Funcionais e os Requisitos Não-Funci
 
 ### Requisitos Funcionais  
 
-**[RF 01] Gerenciar Animais (Criar, editar, excluir)**  **V**      
+**[RF 01] Gerenciar Animais (Criar, editar, excluir)**  **V**        
  O gerenciamento de animais, de uma forma geral, é o cadastro desses animais. Onde podemos editar, cadastrar novos e excluir os registros desses animais. Terá campos camo: tipo, nome, código, raça, nome da mãe, nome do pai, peso e sexo.
     
-**[RF 02] Gerenciamento de prenhes (data que foi coberta, estimativa de nascimento)**  **V**  
+**[RF 02] Gerenciamento de prenhes (data que foi coberta, estimativa de nascimento)**  **V**    
  O gerenciamento de prenhes é uma forma para termos o controle de quando o animal foi coberto e, também, termos uma estimativa de quando irá dar cria. Terá campos como data que foi coberta e estimativa de nascimento.
  
-**[RF 03] Gerenciar Vacinas (Criar, editar, excluir)**  **V**
+**[RF 03] Gerenciar Vacinas (Criar, editar, excluir)**  **V**  
  O gerenciamento de vacinas será um controle de vacinas que os animais tomaram e doses, terá campos para o tipo de vacina a data de vencimento e uma descrição de para que essa vacina serve.
        
 **[RF 04] Controle de Doenças**    
  Uma forma de saber quais doenças o animal já teve, alguns sintomas e qual medicamento foi utilizado.
   
-**[RF 05] Controle de Baixas**  **V**
+**[RF 05] Controle de Baixas**  **V**  
  O controle de baixas pode ser visto de duas formas uma como um indicativo que certo animal morreu e qual a doença que matou, e outra forma os animais que foram vendidos e para onde foi vendido.
    
-**[RF 06] Gerar relatórios de lucratividade**   **V** 
+**[RF 06] Gerar relatórios de lucratividade**   **V**   
  Os relatórios de lucratividade são relatórios de quanto se lucra com esses animais, será demonstrado na forma de gráficos.
                                                                             
-**[RF 07] Gerar relatórios de produção**  **V**  
+**[RF 07] Gerar relatórios de produção**  **V**    
  Os relatórios de produção serão demonstrado na forma de gráficos e será mostrado qual o rendimento desses animais e comparativos de quais que produzem mais. 
                                                                                        
-**[RF 08] Gerenciar estoque (Criar, editar, excluir)**  **V**
+**[RF 08] Gerenciar estoque (Criar, editar, excluir)**  **V**  
 O gerenciamento de estoque será para cadastrar o que se tem de alimento e poder controlar melhor esse estoque e ter uma estimativa de tempo e duração desse alimento. 
   
-**[RF 09] Realizar controle de estoque** **V**   
+**[RF 09] Realizar controle de estoque** **V**     
 O controle de estoque será para ver a validade do que se tem em estoque e ter avisos de quando está baixo.
       
-**[RF 10] Gerar relatórios de estoque**  **V**      
+**[RF 10] Gerar relatórios de estoque**  **V**        
 Os relatórios de estoque será para mostrar o quanto está sendo consumido e o que está mais sendo gasto em um mês.
 
-**[RF 11] Gerenciar Fazendas (Criar, editar, excluir)**  **V**
+**[RF 11] Gerenciar Fazendas (Criar, editar, excluir)**  **V**  
 O gerenciamento de fazenda será um cadastro dos locais onde estão os animais e poderá ter mais de uma fazenda para um mesmo proprietário. Terá campos como pais, estado, cidade, CEP, endereço, número e campos não obrigatórios para preenchimento será hectares e quantidades de animais.
   
-**[RF 12] Gerenciar Usuários (Criar, editar, excluir)**  **V**
+**[RF 12] Gerenciar Usuários (Criar, editar, excluir)**  **V**  
 O gerenciamento de usuário é um cadastro de usuário, nele podemos cadastrar por nome, idade, sexo, E-mail, senha, telefone, endereço e nível de acesso. O nível de acesso é para saber se é o produtor ou o funcionário. Pois o funcionário terá algumas limitações e não poderá fazer qualquer coisa no sistema.
+
+**V** - Itens concluídos. 
 
 ### Requisitos não Funcionais  
 
